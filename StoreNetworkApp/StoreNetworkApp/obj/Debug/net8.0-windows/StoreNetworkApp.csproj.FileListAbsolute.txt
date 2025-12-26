@@ -1,0 +1,17 @@
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\bin\Debug\net8.0-windows\StoreNetworkApp.exe
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\bin\Debug\net8.0-windows\StoreNetworkApp.deps.json
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\bin\Debug\net8.0-windows\StoreNetworkApp.runtimeconfig.json
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\bin\Debug\net8.0-windows\StoreNetworkApp.dll
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\bin\Debug\net8.0-windows\StoreNetworkApp.pdb
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.AssemblyInfo.cs
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.dll
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\refint\StoreNetworkApp.dll
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.pdb
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.genruntimeconfig.cache
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\ref\StoreNetworkApp.dll
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.Forms.Editors.DeliveryEditForm.resources
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.Forms.MainForm.resources
+C:\Users\Admin\Downloads\StoreNetworkApp\StoreNetworkApp\obj\Debug\net8.0-windows\StoreNetworkApp.csproj.GenerateResource.cache

@@ -1,0 +1,128 @@
+{
+  "Network": {
+    "Name": "\u0421\u0435\u0442\u044C \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u043E\u0432 (\u0432\u0430\u0440\u0438\u0430\u043D\u0442 21)",
+    "CentralWarehouseId": "1cc7d239-e245-4a52-bad8-2d6c4645095e",
+    "Id": "4191905c-c70d-4a00-9f93-dbb7e159b26c"
+  },
+  "Warehouse": {
+    "Name": "\u0426\u0435\u043D\u0442\u0440\u0430\u043B\u044C\u043D\u044B\u0439 \u0441\u043A\u043B\u0430\u0434",
+    "Id": "1cc7d239-e245-4a52-bad8-2d6c4645095e"
+  },
+  "Products": [
+    {
+      "Name": "\u041C\u043E\u043B\u043E\u043A\u043E 2.5%",
+      "Unit": "Liter",
+      "Id": "4023012a-794c-4441-9fd8-917ff6c88291"
+    },
+    {
+      "Name": "\u0425\u043B\u0435\u0431",
+      "Unit": "Piece",
+      "Id": "87f95332-8c1b-4ca0-ba19-7015ab7a0130"
+    },
+    {
+      "Name": "\u0421\u0430\u0445\u0430\u0440",
+      "Unit": "Kilogram",
+      "Id": "d6fb0293-d384-4825-948c-db5401e3c285"
+    }
+  ],
+  "Suppliers": [
+    {
+      "Name": "\u041E\u041E\u041E \u041F\u043E\u0441\u0442\u0430\u0432\u043A\u0438\u002B",
+      "DirectorFullName": "\u0418\u0432\u0430\u043D\u043E\u0432 \u0418.\u0418.",
+      "Phone": "\u002B7 900 000-00-00",
+      "Bank": "\u0421\u0431\u0435\u0440\u0431\u0430\u043D\u043A",
+      "AccountNumber": "40702810XXXXXXXXXXXX",
+      "Inn": "7700000000",
+      "Address": {
+        "Region": "\u041C\u043E\u0441\u043A. \u043E\u0431\u043B.",
+        "City": "\u0425\u0438\u043C\u043A\u0438",
+        "Street": "\u041B\u0435\u043D\u0438\u043D\u0430",
+        "House": "1",
+        "Apartment": ""
+      },
+      "Id": "b7495761-7da5-47a0-8326-cf76f7ce5cff"
+    }
+  ],
+  "Stores": [
+    {
+      "Name": "\u041C\u0430\u0433\u0430\u0437\u0438\u043D \u21161",
+      "Address": {
+        "Region": "\u041C\u043E\u0441\u043A. \u043E\u0431\u043B.",
+        "City": "\u0425\u0438\u043C\u043A\u0438",
+        "Street": "\u041C\u043E\u043B\u043E\u0434\u0435\u0436\u043D\u0430\u044F",
+        "House": "10",
+        "Apartment": ""
+      },
+      "Id": "237ebf56-15f3-4a02-80b1-893bf54b89f7"
+    },
+    {
+      "Name": "\u041C\u0430\u0433\u0430\u0437\u0438\u043D \u21162",
+      "Address": {
+        "Region": "\u041C\u043E\u0441\u043A\u0432\u0430",
+        "City": "\u041C\u043E\u0441\u043A\u0432\u0430",
+        "Street": "\u0422\u0432\u0435\u0440\u0441\u043A\u0430\u044F",
+        "House": "15",
+        "Apartment": ""
+      },
+      "Id": "81d3487d-5789-47c6-bfd0-908f6b7ba5c4"
+    }
+  ],
+  "Departments": [
+    {
+      "StoreId": "237ebf56-15f3-4a02-80b1-893bf54b89f7",
+      "Name": "\u041F\u0440\u043E\u0434\u0443\u043A\u0442\u044B",
+      "Id": "ccd046c9-463f-49b8-ac4e-0ad87500cb1e"
+    },
+    {
+      "StoreId": "81d3487d-5789-47c6-bfd0-908f6b7ba5c4",
+      "Name": "\u041F\u0440\u043E\u0434\u0443\u043A\u0442\u044B",
+      "Id": "2f4c7fa1-c818-46a7-bf34-1d65f3f40e3e"
+    }
+  ],
+  "Sellers": [
+    {
+      "StoreId": "237ebf56-15f3-4a02-80b1-893bf54b89f7",
+      "DepartmentId": "ccd046c9-463f-49b8-ac4e-0ad87500cb1e",
+      "LastName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430",
+      "FirstName": "\u0410\u043D\u043D\u0430",
+      "Patronymic": "\u0421\u0435\u0440\u0433\u0435\u0435\u0432\u043D\u0430",
+      "Gender": "Female",
+      "Age": 24,
+      "Address": {
+        "Region": "\u041C\u043E\u0441\u043A. \u043E\u0431\u043B.",
+        "City": "\u0425\u0438\u043C\u043A\u0438",
+        "Street": "\u042E\u0431\u0438\u043B\u0435\u0439\u043D\u0430\u044F",
+        "House": "5",
+        "Apartment": "12"
+      },
+      "WorkExperienceYears": 2,
+      "Qualification": "Seller",
+      "FullName": "\u041F\u0435\u0442\u0440\u043E\u0432\u0430 \u0410\u043D\u043D\u0430 \u0421\u0435\u0440\u0433\u0435\u0435\u0432\u043D\u0430",
+      "Id": "1824adc2-bf71-4812-801d-8c03a1b02684"
+    }
+  ],
+  "WarehouseStock": [
+    {
+      "ProductId": "4023012a-794c-4441-9fd8-917ff6c88291",
+      "PurchasePrice": 55,
+      "Quantity": 200,
+      "Id": "8642b04a-7a02-4210-ae85-4423f22406e3"
+    },
+    {
+      "ProductId": "87f95332-8c1b-4ca0-ba19-7015ab7a0130",
+      "PurchasePrice": 20,
+      "Quantity": 500,
+      "Id": "23623493-d998-45c8-be45-1503b0490047"
+    },
+    {
+      "ProductId": "d6fb0293-d384-4825-948c-db5401e3c285",
+      "PurchasePrice": 48,
+      "Quantity": 150,
+      "Id": "6afcea9c-9377-4d1d-b97a-d043061c4b20"
+    }
+  ],
+  "StoreStock": [],
+  "Deliveries": [],
+  "Requests": [],
+  "RevenueReports": []
+}
